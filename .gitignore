@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Godot generated files
+.godot/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
